@@ -33,3 +33,8 @@ Applicazione desktop open-source in Python per centri d'esame, dedicata all'auto
 ## Licenza
 
 MIT
+
+## Evoluzione e Changelog
+
+- **Fase 1 — Sync Portale e Motore Tariffe:** Sincronizzazione Playwright in sola lettura e calcolo tariffe standard/ISP.
+- **Fase 2 — Report Excel e GUI Desktop (`v1.0.0`):** Aggiunta generazione report multi-foglio `.xlsx` e interfaccia desktop Tkinter.

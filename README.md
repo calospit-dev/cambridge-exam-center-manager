@@ -33,3 +33,8 @@ An open-source Python desktop application for exam centers to automate portal da
 ## License
 
 MIT
+
+## Evolution & Changelog
+
+- **Phase 1 — Portal Sync & Fee Engine:** Read-only Playwright synchronization and standard/ISP fee calculation logic.
+- **Phase 2 — Excel Reporter & Desktop GUI (`v1.0.0`):** Added multi-sheet `.xlsx` executive reporting and Tkinter desktop interface.
