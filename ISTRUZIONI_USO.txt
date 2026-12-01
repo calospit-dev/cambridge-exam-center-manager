@@ -1,0 +1,38 @@
+================================================================================
+CAMBRIDGE CECP - SISTEMA DIREZIONALE & CONTROLLO DI GESTIONE (IT000)
+Versione Produzione (Release 1.0)
+================================================================================
+
+1. COME AVVIARE IL PROGRAMMA
+   Basta fare doppio clic sul file:
+   --> Avvia_Report_CECP.bat
+
+2. COSA FA L'APPLICAZIONE
+   • Inserimento email e password del portale Cambridge CECP (pre-impostate e modificabili).
+   • Selezione dell'intervallo di Anno Accademico (da 2019/2020 a 2026/2027).
+   • Due modalità operative:
+     a) "GENERA REPORT IMMEDIATO": Genera istantaneamente (in 2 secondi) il report 
+        Excel completo a 6 fogli utilizzando l'intero archivio storico di 534 sessioni.
+     b) "AGGIORNA & SINCRONIZZA": Si collega al portale Cambridge CECP in modalità 
+        STRICT READ-ONLY, legge le sessioni correnti, aggiorna il database ed esporta il report.
+
+3. STRUTTURA DEL REPORT EXCEL (Report_Cambridge_CECP_Finale.xlsx)
+   • Foglio 1: 📊 Dashboard Direzionale
+     - Grandi schede KPI: Candidati Totali, Sessioni Totali, Fatturato Stimato, Utile Netto Globale.
+     - Tabella aggregata per Anno Accademico (01/08 - 31/07) con ricavi, costi Cambridge e margini netti.
+   • Foglio 2: 🎯 Redditività per Livello
+     - Starters, Movers, Flyers, KET, PET, FCE, CAE, CPE, TKT con margini unitari Standard vs ISP.
+   • Foglio 3: 🏫 Preparation Centres
+     - Elenco scuole partner e centri di preparazione, esami per ciascun anno accademico,
+       stato ATTIVO / INATTIVO (0 esami).
+   • Foglio 4: 👥 Interni vs Privati
+     - Segmentazione candidati tra studenti interni di Example Exam Center e candidati privati / scuole esterne.
+   • Foglio 5: 📋 Registro Economico Sessioni
+     - Tutte le 534 sessioni d'esame con data, livello, modalità, candidati, tariffa applicata, ricavo, costo Cambridge e utile netto.
+   • Foglio 6: ⚙️ Listino & Tariffe Config
+     - Costi ufficiali Cambridge 2026/2027, Tariffe Centro Standard e ISP (con codici campagna 20IT0001 / 20IT0008), fasce trasferta a km (€5, €9, €11, €13) e penali tardive (€31 / €91).
+
+4. SICUREZZA ASSOLUTA
+   L'applicazione opera in modalità STRICT READ-ONLY. Nessuna modifica o invio viene 
+   mai effettuato sul portale ufficiale Cambridge.
+================================================================================

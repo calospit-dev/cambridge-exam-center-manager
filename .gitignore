@@ -1,0 +1,11 @@
+config_tariffe.json
+candidati_dettagliati_raw.json
+sessioni_estratte_raw.json
+*.xlsx
+*.zip
+.env
+__pycache__/
+*.pyc
+build/
+dist/
+.venv/

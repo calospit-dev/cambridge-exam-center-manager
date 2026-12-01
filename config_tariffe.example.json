@@ -1,0 +1,84 @@
+{
+  "valuta": "EUR",
+  "versione_listino": "2026/2027",
+  "calendario_accademico_standard": {
+    "inizio_gg_mm": "01/08",
+    "fine_gg_mm": "31/07"
+  },
+  "campaign_codes_isp": [
+    "20IT0001",
+    "20IT0008"
+  ],
+  "costi_cambridge": {
+    "YLE Starters (Pre-A1)": 34.75,
+    "YLE Movers (A1)": 37.25,
+    "YLE Flyers (A2)": 40.75,
+    "A2 Key (KET)": 55.75,
+    "B1 Preliminary (PET)": 60.25,
+    "B2 First (FCE)": 112.0,
+    "C1 Advanced (CAE)": 119.0,
+    "C2 Proficiency (CPE)": 128.0,
+    "TKT (Teaching Knowledge Test)": 38.5
+  },
+  "tariffe_standard_center": {
+    "YLE Starters (Pre-A1)": 75.5,
+    "YLE Movers (A1)": 81.5,
+    "YLE Flyers (A2)": 87.5,
+    "A2 Key (KET)": 123.5,
+    "B1 Preliminary (PET)": 136.5,
+    "B2 First (FCE)": 264.5,
+    "C1 Advanced (CAE)": 271.5,
+    "C2 Proficiency (CPE)": 278.5,
+    "TKT (Teaching Knowledge Test)": 73.0
+  },
+  "tariffe_isp_center": {
+    "YLE Starters (Pre-A1)": 70.0,
+    "YLE Movers (A1)": 74.0,
+    "YLE Flyers (A2)": 82.0,
+    "A2 Key (KET)": 110.0,
+    "B1 Preliminary (PET)": 119.0,
+    "B2 First (FCE)": 231.5,
+    "C1 Advanced (CAE)": 253.0,
+    "C2 Proficiency (CPE)": 266.0,
+    "TKT (Teaching Knowledge Test)": 69.5
+  },
+  "fasce_trasferta_km": {
+    "entro_30_km": 5.0,
+    "entro_60_km": 9.0,
+    "entro_80_km": 11.0,
+    "entro_90_km": 13.0
+  },
+  "costi_extra_standard": {
+    "penale_late_entry_base": 31.0,
+    "penale_late_entry_dopo_kad": 91.0,
+    "soglia_minima_candidati_sessione": 20,
+    "conguaglio_default_sotto_soglia": 0.0
+  },
+  "trasferte_per_prep_centre": {
+    "Example Exam Center": "nessuna",
+    "Example High School A": "entro_30_km",
+    "Example High School B": "oltre_30_km"
+  },
+  "costi_extra_per_sessione": {},
+  "listini_per_anno": {},
+  "anagrafica_preparation_centres": [
+    {
+      "nome": "Example Exam Center",
+      "tipo": "Direct Exam Center (IT000)",
+      "citta": "Example City (0 km)",
+      "email": "center@example.com"
+    },
+    {
+      "nome": "Example High School A",
+      "tipo": "Partner School",
+      "citta": "Example City (5 km)",
+      "email": "school.a@example.com"
+    },
+    {
+      "nome": "Example High School B",
+      "tipo": "Partner School",
+      "citta": "Nearby Town (35 km)",
+      "email": "school.b@example.com"
+    }
+  ]
+}
